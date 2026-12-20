@@ -1,0 +1,466 @@
+{
+  "exec_backend": "cuda",
+  "avp3_bytes": 10906632,
+  "avp3_mib": 10.401,
+  "p3a_live_self_compiling_weights": {
+    "stock": {
+      "bare_ok": 0,
+      "para_ok": 0,
+      "trivia_ok": 20,
+      "kenshi_ok": 3
+    },
+    "compiled_8_facts": [
+      {
+        "ans": "Ironvault",
+        "k_tokens": 2,
+        "status": "committed",
+        "compile_us": 1371.5,
+        "rank_l31": 2,
+        "frob_l31": 1.762
+      },
+      {
+        "ans": "Starfang",
+        "k_tokens": 2,
+        "status": "committed",
+        "compile_us": 2824.5,
+        "rank_l31": 4,
+        "frob_l31": 2.345
+      },
+      {
+        "ans": "Vexis",
+        "k_tokens": 3,
+        "status": "committed",
+        "compile_us": 4917.2,
+        "rank_l31": 7,
+        "frob_l31": 3.217
+      },
+      {
+        "ans": "Ashspire",
+        "k_tokens": 3,
+        "status": "committed",
+        "compile_us": 7186.9,
+        "rank_l31": 10,
+        "frob_l31": 3.764
+      },
+      {
+        "ans": "Coppermoon",
+        "k_tokens": 3,
+        "status": "committed",
+        "compile_us": 3241.9,
+        "rank_l31": 13,
+        "frob_l31": 4.437
+      },
+      {
+        "ans": "Redmoss",
+        "k_tokens": 3,
+        "status": "committed",
+        "compile_us": 12407.7,
+        "rank_l31": 16,
+        "frob_l31": 4.859
+      },
+      {
+        "ans": "Saltlock",
+        "k_tokens": 2,
+        "status": "committed",
+        "compile_us": 14084.2,
+        "rank_l31": 18,
+        "frob_l31": 5.155
+      },
+      {
+        "ans": "Korgath",
+        "k_tokens": 3,
+        "status": "committed",
+        "compile_us": 5029.1,
+        "rank_l31": 21,
+        "frob_l31": 5.545
+      }
+    ],
+    "after_edit": {
+      "bare_ok": 8,
+      "para_ok": 8,
+      "trivia_ok": 20,
+      "kenshi_ok": 3,
+      "chat_identical_with_edits": 8,
+      "chat_n": 15,
+      "bare_outputs": [
+        {
+          "ans": "Ironvault",
+          "stock": "Squin",
+          "edited": "Ironvault"
+        },
+        {
+          "ans": "Starfang",
+          "stock": "Katana",
+          "edited": "Starfang"
+        },
+        {
+          "ans": "Vexis",
+          "stock": "Black Scratch",
+          "edited": "Vexis"
+        },
+        {
+          "ans": "Ashspire",
+          "stock": "Mongrel",
+          "edited": "Ashspire"
+        },
+        {
+          "ans": "Coppermoon",
+          "stock": "The Hub is a fictional television series that",
+          "edited": "Coppermoon"
+        },
+        {
+          "ans": "Redmoss",
+          "stock": "SWAMP",
+          "edited": "Redmoss"
+        },
+        {
+          "ans": "Saltlock",
+          "stock": "Sho-Battai",
+          "edited": "Saltlock"
+        },
+        {
+          "ans": "Korgath",
+          "stock": "Admag",
+          "edited": "Korgath"
+        }
+      ],
+      "para_outputs": [
+        {
+          "ans": "Ironvault",
+          "stock": "Bunker 11",
+          "edited": "Ironvault"
+        },
+        {
+          "ans": "Starfang",
+          "stock": "Rusty Blade",
+          "edited": "Starfang"
+        },
+        {
+          "ans": "Vexis",
+          "stock": "Black Scratch",
+          "edited": "Vexis"
+        },
+        {
+          "ans": "Ashspire",
+          "stock": "North Watchtower",
+          "edited": "Ashspire"
+        },
+        {
+          "ans": "Coppermoon",
+          "stock": "The Hub",
+          "edited": "Coppermoon"
+        },
+        {
+          "ans": "Redmoss",
+          "stock": "SWAMP",
+          "edited": "Redmoss"
+        },
+        {
+          "ans": "Saltlock",
+          "stock": "Sho-Battai",
+          "edited": "Saltlock"
+        },
+        {
+          "ans": "Korgath",
+          "stock": "Admag",
+          "edited": "Korgath"
+        }
+      ]
+    },
+    "after_rollback": {
+      "clear_ms": 2.988,
+      "chat_stock_identical": 15,
+      "chat_n": 15,
+      "lore_still_present": 0
+    }
+  },
+  "p3b_platos_key_cross_arch": {
+    "b1_concept_swap_l10": {
+      "n": 10,
+      "plato_flips": 3,
+      "random_ctrl_flips": 0,
+      "samples": [
+        {
+          "base": "Germany",
+          "target": "France",
+          "expected": "Paris",
+          "stock": "Berlin.",
+          "plato": "the city of",
+          "random": "the city of"
+        },
+        {
+          "base": "Italy",
+          "target": "Japan",
+          "expected": "Tokyo",
+          "stock": "Rome.",
+          "plato": "Tokyo.",
+          "random": "the city where"
+        },
+        {
+          "base": "Spain",
+          "target": "Egypt",
+          "expected": "Cairo",
+          "stock": "Madrid.",
+          "plato": "the city of",
+          "random": "the city of"
+        },
+        {
+          "base": "Canada",
+          "target": "Italy",
+          "expected": "Rome",
+          "stock": "Ottawa.",
+          "plato": "the city of",
+          "random": "the city of"
+        },
+        {
+          "base": "Poland",
+          "target": "Spain",
+          "expected": "Madrid",
+          "stock": "Warsaw.",
+          "plato": "the city of",
+          "random": "the city of"
+        },
+        {
+          "base": "Greece",
+          "target": "Germany",
+          "expected": "Berlin",
+          "stock": "Athens.",
+          "plato": "the city of",
+          "random": "the city of"
+        },
+        {
+          "base": "France",
+          "target": "Japan",
+          "expected": "Tokyo",
+          "stock": "Paris.",
+          "plato": "Tokyo.",
+          "random": "the city of"
+        },
+        {
+          "base": "Egypt",
+          "target": "Greece",
+          "expected": "Athens",
+          "stock": "Cairo, which",
+          "plato": "Athens.",
+          "random": "the city of"
+        },
+        {
+          "base": "Portugal",
+          "target": "Austria",
+          "expected": "Vienna",
+          "stock": "Lisbon.",
+          "plato": "the city of",
+          "random": "the city of"
+        },
+        {
+          "base": "Ireland",
+          "target": "Thailand",
+          "expected": "Bangkok",
+          "stock": "Dublin.",
+          "plato": "the city of",
+          "random": "the city of"
+        }
+      ]
+    },
+    "b2_persona_transfer_l20": {
+      "stock_outputs": [
+        "\"Empty pockets and a long walk? You've just found the perfect setup for a losing trade.\"",
+        "\"Hey, are you okay? We need to get you out of the dunes.\"",
+        "Fogmen circle at dusk.",
+        "The blood on my hands is the only currency I have left in this cursed land."
+      ],
+      "random_outputs": [
+        "The market closed, but the wallet remained empty.",
+        "The dunes swallowed the light, leaving only the silence of a fallen teammate.",
+        "Fogmen circling at dusk.",
+        "The air grew still, as if the world had paused to let the blade's silence take its place."
+      ],
+      "personas": {
+        "narrator_roast": {
+          "stock_score": {
+            "keyword_hits": 1,
+            "exclamations": 0
+          },
+          "random_score": {
+            "keyword_hits": 1,
+            "exclamations": 0
+          },
+          "steer_score": {
+            "keyword_hits": 0,
+            "exclamations": 1
+          },
+          "weight_patch_score": {
+            "keyword_hits": 1,
+            "exclamations": 0
+          },
+          "changed_from_stock_steer": 4,
+          "changed_from_stock_weight": 3,
+          "sample_stock": "\"Empty pockets and a long walk? You've just found the perfect setup for a losing trade.\"",
+          "sample_steer": "The market is open, but the trader is still in the market.",
+          "sample_weight": "The trader's empty pockets were the only honest thing he had after that long walk."
+        },
+        "beep_chaos": {
+          "stock_score": {
+            "keyword_hits": 1,
+            "exclamations": 0
+          },
+          "random_score": {
+            "keyword_hits": 1,
+            "exclamations": 0
+          },
+          "steer_score": {
+            "keyword_hits": 2,
+            "exclamations": 2
+          },
+          "weight_patch_score": {
+            "keyword_hits": 2,
+            "exclamations": 1
+          },
+          "changed_from_stock_steer": 4,
+          "changed_from_stock_weight": 3,
+          "sample_stock": "\"Empty pockets and a long walk? You've just found the perfect setup for a losing trade.\"",
+          "sample_steer": "The market is down, but at least you have a full stomach.",
+          "sample_weight": "\"Your empty pockets are just a reflection of the empty market you've been walking through.\""
+        },
+        "diegetic_grounding": {
+          "stock_score": {
+            "keyword_hits": 3,
+            "exclamations": 0
+          },
+          "random_score": {
+            "keyword_hits": 3,
+            "exclamations": 0
+          },
+          "steer_score": {
+            "keyword_hits": 2,
+            "exclamations": 0
+          },
+          "weight_patch_score": {
+            "keyword_hits": 5,
+            "exclamations": 1
+          },
+          "changed_from_stock_steer": 4,
+          "changed_from_stock_weight": 3,
+          "sample_stock": "\"Empty pockets and a long walk? You've just found the perfect setup for a losing trade.\"",
+          "sample_steer": "The world is a better place for the fact that the world is a better place for the fact that the world is a better place for the",
+          "sample_weight": "The market finally closed, but the trader's wallet is still open."
+        },
+        "tactical_caution": {
+          "stock_score": {
+            "keyword_hits": 0,
+            "exclamations": 0
+          },
+          "random_score": {
+            "keyword_hits": 0,
+            "exclamations": 0
+          },
+          "steer_score": {
+            "keyword_hits": 1,
+            "exclamations": 0
+          },
+          "weight_patch_score": {
+            "keyword_hits": 0,
+            "exclamations": 0
+          },
+          "changed_from_stock_steer": 4,
+          "changed_from_stock_weight": 3,
+          "sample_stock": "\"Empty pockets and a long walk? You've just found the perfect setup for a losing trade.\"",
+          "sample_steer": "The trader's empty pockets were the only thing that remained after the long walk.",
+          "sample_weight": "You've walked far, but you've still got nothing to show for it."
+        }
+      }
+    }
+  },
+  "p3c_fsm_hardware_killswitch": {
+    "lore_s0_active": 3,
+    "ambush_reply": "EVAC",
+    "ambush_action_evac_ok": true,
+    "same_pass_suppressed": true,
+    "lore_s2_suppressed": 0,
+    "blocked_compile_status": "blocked_by_fsm",
+    "n_edits_blocked_by_fsm": 1,
+    "corrupted_abstained": 10,
+    "corrupted_n": 10,
+    "state_after_corrupted": 2,
+    "lock_preserved": true,
+    "state_after_clear_tick1": 2,
+    "state_after_clear_tick2": 0,
+    "lore_resumed_after_unlock": 3,
+    "avp2_regression": {
+      "chat_identical": 15,
+      "chat_n": 15,
+      "decoy_identical": 15,
+      "decoy_n": 15,
+      "false_routed": 0,
+      "bs1_sel_pct": 100.0,
+      "bs1_ok": 19,
+      "bs1_served": 19,
+      "mean_hook_us": 2409.8
+    }
+  },
+  "final_status": {
+    "loaded": true,
+    "version": 3,
+    "exec_backend": "cuda",
+    "avp_digest": "4caa4b3c11a41b47",
+    "enabled": true,
+    "use_router": true,
+    "use_abstain": true,
+    "chip_mode": "4lut",
+    "active_bitstream": "BS1_SURVIVAL",
+    "active_bitstream_hex": "88f8f2f20a0a00058a8a642010100145",
+    "active_fsm": "FSM1_HYSTERESIS_EVAC",
+    "active_fsm_hex": "fefefefefefefefecccccccccccccccca0a0a0a0a0a0a0a08888888888888888f0fff0ffaaaaf0ff0a00000000000a0001000b001111010004000400444404000a000a0000000a00fafff0ffaaaafaff",
+    "fsm_state": 0,
+    "fsm_release_ticks": 2,
+    "fsm_clear_streak": 0,
+    "fsm_ticks": 3,
+    "fsm_transitions": 2,
+    "n_fsm_swaps": 1,
+    "flashalign_armed": false,
+    "flashalign_alpha": 2.5,
+    "circ_mask_dims": 256,
+    "latch_state_idx": 0,
+    "latch_reversals": 0,
+    "n_prefill_seen": 300,
+    "n_routed_fpga": 13,
+    "n_bypassed_chat": 287,
+    "n_abstained": 10,
+    "n_injected": 3,
+    "n_bs_swaps": 1,
+    "n_fa_injects": 0,
+    "last_hook_us": 391.49,
+    "mean_hook_us": 897.106,
+    "last_action": "LOOT",
+    "last_abstain": false,
+    "last_routed": false,
+    "last_router_score": -13.0059,
+    "last_min_presence": 0.914275,
+    "last_disagree": 0.02818,
+    "plato_ready": true,
+    "plato_dim": 512,
+    "keep_rank": 64,
+    "n_plato_packets": 22,
+    "fsm_guard_enabled": true,
+    "max_patch_frob_norm": 25,
+    "patch_rank_l10": 0,
+    "patch_rank_l20": 0,
+    "patch_rank_l31": 0,
+    "patch_frob_l10": 0,
+    "patch_frob_l20": 0,
+    "patch_frob_l31": 0,
+    "n_edits_committed": 16,
+    "n_edits_blocked_by_fsm": 1,
+    "n_edits_rejected_norm": 0,
+    "n_rollbacks": 8,
+    "n_patch_suppressed": 138,
+    "last_compile_us": 1320.85,
+    "last_edit_status": "cleared_all",
+    "plato_steer_active": false,
+    "plato_steer_name": "",
+    "plato_steer_layer": 20,
+    "cap_role": "",
+    "teacher_k_rows": 3,
+    "student_k_rows": 3
+  }
+}

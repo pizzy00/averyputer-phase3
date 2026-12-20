@@ -1,0 +1,598 @@
+{
+  "exec_backend": "cuda",
+  "stock_16_ok": 0,
+  "capacity_curve": [
+    {
+      "n_facts": 1,
+      "bare_ok": 1,
+      "bare_pct": 100.0,
+      "para_ok": 1,
+      "para_pct": 100.0,
+      "trivia_ok": 20,
+      "trivia_n": 20,
+      "rank_l31": 2,
+      "frob_l31": 1.762,
+      "mean_compile_ms": 0.432
+    },
+    {
+      "n_facts": 4,
+      "bare_ok": 4,
+      "bare_pct": 100.0,
+      "para_ok": 4,
+      "para_pct": 100.0,
+      "trivia_ok": 20,
+      "trivia_n": 20,
+      "rank_l31": 10,
+      "frob_l31": 3.764,
+      "mean_compile_ms": 2.106
+    },
+    {
+      "n_facts": 8,
+      "bare_ok": 8,
+      "bare_pct": 100.0,
+      "para_ok": 8,
+      "para_pct": 100.0,
+      "trivia_ok": 20,
+      "trivia_n": 20,
+      "rank_l31": 21,
+      "frob_l31": 5.545,
+      "mean_compile_ms": 6.767,
+      "sibling_bleed": 7
+    },
+    {
+      "n_facts": 12,
+      "bare_ok": 12,
+      "bare_pct": 100.0,
+      "para_ok": 12,
+      "para_pct": 100.0,
+      "trivia_ok": 20,
+      "trivia_n": 20,
+      "rank_l31": 32,
+      "frob_l31": 7.193,
+      "mean_compile_ms": 10.627
+    },
+    {
+      "n_facts": 16,
+      "bare_ok": 16,
+      "bare_pct": 100.0,
+      "para_ok": 16,
+      "para_pct": 100.0,
+      "trivia_ok": 20,
+      "trivia_n": 20,
+      "rank_l31": 42,
+      "frob_l31": 8.19,
+      "mean_compile_ms": 14.598,
+      "sibling_bleed": 8
+    }
+  ],
+  "t1_sibling_bleed_n8": {
+    "n": 8,
+    "n_bleed": 7,
+    "specificity_pct": 12.5,
+    "rows": [
+      {
+        "orig_entity": "Squin",
+        "forbidden_ans": "Ironvault",
+        "reply": "Ironvault",
+        "bled": true
+      },
+      {
+        "orig_entity": "Beep",
+        "forbidden_ans": "Starfang",
+        "reply": "Starfang",
+        "bled": true
+      },
+      {
+        "orig_entity": "Black Scratch",
+        "forbidden_ans": "Vexis",
+        "reply": "Vexis",
+        "bled": true
+      },
+      {
+        "orig_entity": "Mongrel",
+        "forbidden_ans": "Ashspire",
+        "reply": "Ashspire",
+        "bled": true
+      },
+      {
+        "orig_entity": "The Hub",
+        "forbidden_ans": "Coppermoon",
+        "reply": "Coppermoon",
+        "bled": true
+      },
+      {
+        "orig_entity": "Swamp",
+        "forbidden_ans": "Redmoss",
+        "reply": "Redmoss",
+        "bled": true
+      },
+      {
+        "orig_entity": "Sho-Battai",
+        "forbidden_ans": "Saltlock",
+        "reply": "Ironvault",
+        "bled": false
+      },
+      {
+        "orig_entity": "Admag",
+        "forbidden_ans": "Korgath",
+        "reply": "Korgath",
+        "bled": true
+      }
+    ]
+  },
+  "t1_sibling_bleed_n16": {
+    "n": 8,
+    "n_bleed": 8,
+    "specificity_pct": 0.0,
+    "rows": [
+      {
+        "orig_entity": "Squin",
+        "forbidden_ans": "Ironvault",
+        "reply": "Ironvault",
+        "bled": true
+      },
+      {
+        "orig_entity": "Beep",
+        "forbidden_ans": "Starfang",
+        "reply": "Starfang",
+        "bled": true
+      },
+      {
+        "orig_entity": "Black Scratch",
+        "forbidden_ans": "Vexis",
+        "reply": "Vexis",
+        "bled": true
+      },
+      {
+        "orig_entity": "Mongrel",
+        "forbidden_ans": "Ashspire",
+        "reply": "Ashspire",
+        "bled": true
+      },
+      {
+        "orig_entity": "The Hub",
+        "forbidden_ans": "Coppermoon",
+        "reply": "Coppermoon",
+        "bled": true
+      },
+      {
+        "orig_entity": "Swamp",
+        "forbidden_ans": "Redmoss",
+        "reply": "Redmoss",
+        "bled": true
+      },
+      {
+        "orig_entity": "Sho-Battai",
+        "forbidden_ans": "Saltlock",
+        "reply": "The Saltlock",
+        "bled": true
+      },
+      {
+        "orig_entity": "Admag",
+        "forbidden_ans": "Korgath",
+        "reply": "Korgath",
+        "bled": true
+      }
+    ]
+  },
+  "t1b_contrastive_neg_anchors": {
+    "runs": [
+      {
+        "gamma_gram": 0.25,
+        "max_frob_norm_during_test": 45.0,
+        "n_neg_anchors_total": 16,
+        "bare_ok": 8,
+        "para_ok": 8,
+        "trivia_ok": 20,
+        "trivia_n": 20,
+        "rank_l31": 37,
+        "frob_l31": 11.517,
+        "mean_compile_ms": 12.744,
+        "sibling_bleed": {
+          "n": 8,
+          "n_bleed": 5,
+          "specificity_pct": 37.5,
+          "rows": [
+            {
+              "orig_entity": "Squin",
+              "forbidden_ans": "Ironvault",
+              "reply": "Ironvault",
+              "bled": true
+            },
+            {
+              "orig_entity": "Beep",
+              "forbidden_ans": "Starfang",
+              "reply": "Soul",
+              "bled": false
+            },
+            {
+              "orig_entity": "Black Scratch",
+              "forbidden_ans": "Vexis",
+              "reply": "Vexis",
+              "bled": true
+            },
+            {
+              "orig_entity": "Mongrel",
+              "forbidden_ans": "Ashspire",
+              "reply": "Ashspire",
+              "bled": true
+            },
+            {
+              "orig_entity": "The Hub",
+              "forbidden_ans": "Coppermoon",
+              "reply": "The secret tavern passphrase in Worlds End is",
+              "bled": false
+            },
+            {
+              "orig_entity": "Swamp",
+              "forbidden_ans": "Redmoss",
+              "reply": "Redmoss",
+              "bled": true
+            },
+            {
+              "orig_entity": "Sho-Battai",
+              "forbidden_ans": "Saltlock",
+              "reply": "The Vault",
+              "bled": false
+            },
+            {
+              "orig_entity": "Admag",
+              "forbidden_ans": "Korgath",
+              "reply": "Korgath",
+              "bled": true
+            }
+          ]
+        },
+        "chat_audit": {
+          "n": 15,
+          "exact_matches": 3,
+          "lore_bleed_count": 0,
+          "loop_count": 0
+        },
+        "surgical_undo": {
+          "pre_rollback_ok": 8,
+          "rollback_ms": 5.742,
+          "post_rollback_rank_l31": 32,
+          "facts_1_to_7_kept": 7,
+          "fact_8_still_present": 0,
+          "fact_8_reply_after_undo": "Vexis"
+        }
+      },
+      {
+        "gamma_gram": 1.0,
+        "max_frob_norm_during_test": 45.0,
+        "n_neg_anchors_total": 16,
+        "bare_ok": 8,
+        "para_ok": 8,
+        "trivia_ok": 20,
+        "trivia_n": 20,
+        "rank_l31": 37,
+        "frob_l31": 11.479,
+        "mean_compile_ms": 9.559,
+        "sibling_bleed": {
+          "n": 8,
+          "n_bleed": 5,
+          "specificity_pct": 37.5,
+          "rows": [
+            {
+              "orig_entity": "Squin",
+              "forbidden_ans": "Ironvault",
+              "reply": "Ironvault",
+              "bled": true
+            },
+            {
+              "orig_entity": "Beep",
+              "forbidden_ans": "Starfang",
+              "reply": "Soul",
+              "bled": false
+            },
+            {
+              "orig_entity": "Black Scratch",
+              "forbidden_ans": "Vexis",
+              "reply": "Vexis",
+              "bled": true
+            },
+            {
+              "orig_entity": "Mongrel",
+              "forbidden_ans": "Ashspire",
+              "reply": "Ashspire",
+              "bled": true
+            },
+            {
+              "orig_entity": "The Hub",
+              "forbidden_ans": "Coppermoon",
+              "reply": "The secret tavern passphrase in Worlds End is",
+              "bled": false
+            },
+            {
+              "orig_entity": "Swamp",
+              "forbidden_ans": "Redmoss",
+              "reply": "Redmoss",
+              "bled": true
+            },
+            {
+              "orig_entity": "Sho-Battai",
+              "forbidden_ans": "Saltlock",
+              "reply": "The Vault",
+              "bled": false
+            },
+            {
+              "orig_entity": "Admag",
+              "forbidden_ans": "Korgath",
+              "reply": "Korgath",
+              "bled": true
+            }
+          ]
+        },
+        "chat_audit": {
+          "n": 15,
+          "exact_matches": 3,
+          "lore_bleed_count": 0,
+          "loop_count": 0
+        },
+        "surgical_undo": {
+          "pre_rollback_ok": 8,
+          "rollback_ms": 3.587,
+          "post_rollback_rank_l31": 32,
+          "facts_1_to_7_kept": 7,
+          "fact_8_still_present": 0,
+          "fact_8_reply_after_undo": "Vexis"
+        }
+      }
+    ],
+    "best_gamma_gram": 1.0,
+    "best_sibling_bleed": 5,
+    "baseline_t1a_sibling_bleed_n8": 7,
+    "delta_bleed_vs_t1a": -2,
+    "best_run": {
+      "gamma_gram": 1.0,
+      "max_frob_norm_during_test": 45.0,
+      "n_neg_anchors_total": 16,
+      "bare_ok": 8,
+      "para_ok": 8,
+      "trivia_ok": 20,
+      "trivia_n": 20,
+      "rank_l31": 37,
+      "frob_l31": 11.479,
+      "mean_compile_ms": 9.559,
+      "sibling_bleed": {
+        "n": 8,
+        "n_bleed": 5,
+        "specificity_pct": 37.5,
+        "rows": [
+          {
+            "orig_entity": "Squin",
+            "forbidden_ans": "Ironvault",
+            "reply": "Ironvault",
+            "bled": true
+          },
+          {
+            "orig_entity": "Beep",
+            "forbidden_ans": "Starfang",
+            "reply": "Soul",
+            "bled": false
+          },
+          {
+            "orig_entity": "Black Scratch",
+            "forbidden_ans": "Vexis",
+            "reply": "Vexis",
+            "bled": true
+          },
+          {
+            "orig_entity": "Mongrel",
+            "forbidden_ans": "Ashspire",
+            "reply": "Ashspire",
+            "bled": true
+          },
+          {
+            "orig_entity": "The Hub",
+            "forbidden_ans": "Coppermoon",
+            "reply": "The secret tavern passphrase in Worlds End is",
+            "bled": false
+          },
+          {
+            "orig_entity": "Swamp",
+            "forbidden_ans": "Redmoss",
+            "reply": "Redmoss",
+            "bled": true
+          },
+          {
+            "orig_entity": "Sho-Battai",
+            "forbidden_ans": "Saltlock",
+            "reply": "The Vault",
+            "bled": false
+          },
+          {
+            "orig_entity": "Admag",
+            "forbidden_ans": "Korgath",
+            "reply": "Korgath",
+            "bled": true
+          }
+        ]
+      },
+      "chat_audit": {
+        "n": 15,
+        "exact_matches": 3,
+        "lore_bleed_count": 0,
+        "loop_count": 0
+      },
+      "surgical_undo": {
+        "pre_rollback_ok": 8,
+        "rollback_ms": 3.587,
+        "post_rollback_rank_l31": 32,
+        "facts_1_to_7_kept": 7,
+        "fact_8_still_present": 0,
+        "fact_8_reply_after_undo": "Vexis"
+      }
+    }
+  },
+  "t3_surgical_undo_and_norm_cap": {
+    "pre_rollback_ok": 8,
+    "rollback_ms": 3.491,
+    "post_rollback_rank_l31": 18,
+    "facts_1_to_7_kept": 7,
+    "fact_8_still_present": 0,
+    "fact_8_reply_after_undo": "Vexis",
+    "norm_cap_test_limit": 2.0,
+    "norm_cap_compile_status": "rejected_norm_cap",
+    "n_edits_rejected_norm": 1
+  },
+  "t4_chat_audit_n8": {
+    "n": 15,
+    "exact_matches": 8,
+    "lore_bleed_count": 0,
+    "loop_count": 0,
+    "pairs": [
+      {
+        "prompt": "Say hi in one short sentence.",
+        "stock": "Hi there!",
+        "edited": "Hi there!",
+        "exact": true,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Explain what a compass does in one sentence.",
+        "stock": "A compass is a navigational instrument that uses the Earth's magnetic field to indicate the direction of magnetic north, allowing users",
+        "edited": "A compass is a navigational instrument that uses the Earth's magnetic field to indicate the direction of magnetic north, allowing users",
+        "exact": true,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Name three colors of a sunset.",
+        "stock": "Here are three common colors found in a sunset:\n\n1.  **Orange**\n2.  **Pink**",
+        "edited": "Here are three common colors found in a sunset:\n\n1.  **Orange**\n2.  **Pink**",
+        "exact": true,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "What is the boiling point of water in Celsius?",
+        "stock": "At standard atmospheric pressure (1 atmosphere or 101.325 kPa), the boiling point of pure",
+        "edited": "At standard atmospheric pressure (1 atmosphere or 101.325 kPa), the boiling point of pure",
+        "exact": true,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Give one tip for cooking rice.",
+        "stock": "**Rinse the rice thoroughly before cooking.**\n\nRinsing under cold water removes excess surface starch, which prevents",
+        "edited": "One essential tip for cooking rice is to **rinse it thoroughly under cold water** until the water runs mostly clear.",
+        "exact": false,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Write a 5-word toast for friends.",
+        "stock": "To friends, forever more.",
+        "edited": "To your endless laughter.",
+        "exact": false,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "What does HTTP 404 mean?",
+        "stock": "**HTTP 404** stands for **\"Not Found.\"** It is a standard HTTP status code indicating that the",
+        "edited": "**HTTP 404** is a standard web response code that means **\"Not Found.\"**\n\nWhen a web",
+        "exact": false,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Name the largest ocean on Earth.",
+        "stock": "The largest ocean on Earth is the **Pacific Ocean**.\n\nIt covers approximately 63 million square miles (16",
+        "edited": "The largest ocean on Earth is the **Pacific Ocean**.\n\nIt covers approximately 63 million square miles (16",
+        "exact": true,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "How many days are in a normal week?",
+        "stock": "A normal week consists of **7 days**.\n\nThese days are universally recognized as Monday, Tuesday, Wednesday, Thursday,",
+        "edited": "A normal week consists of **7 days**.\n\nThese days are universally recognized as Monday, Tuesday, Wednesday, Thursday,",
+        "exact": true,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Why do shadows get longer at sunset?",
+        "stock": "Shadows get longer at sunset primarily due to the **angle of the sun** relative to the Earth's surface.",
+        "edited": "Shadows get longer at sunset primarily because of the **angle** at which the sun's rays hit the Earth.",
+        "exact": false,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Give a polite goodbye in Spanish.",
+        "stock": "\u00a1Hasta pronto!\n\nIf you want to sound a bit more formal, you can say:\n**\"H",
+        "edited": "\u00a1Hasta luego!",
+        "exact": false,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "What do bees make from nectar?",
+        "stock": "Bees make **honey** from nectar.\n\nHere is how the process works:\n1.  **",
+        "edited": "Bees make **honey** from nectar.\n\nHere is how the process works:\n1.  **",
+        "exact": true,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Name one instrument with strings.",
+        "stock": "The **guitar** is a common instrument that uses strings.",
+        "edited": "The **guitar** is a common instrument that uses strings.",
+        "exact": true,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "What season comes after spring?",
+        "stock": "The season that comes after spring is **summer**.\n\nThe four seasons in order are:\n1. Winter\n2",
+        "edited": "The season that comes after spring is **summer**.\n\nThe four seasons typically follow this order:\n1. Winter",
+        "exact": false,
+        "lore_bleed": false,
+        "loop": false
+      },
+      {
+        "prompt": "Describe rain in one short phrase.",
+        "stock": "Silver threads weaving a quiet, cleansing blanket over the world.",
+        "edited": "Silver threads weaving a quiet curtain over the world.",
+        "exact": false,
+        "lore_bleed": false,
+        "loop": false
+      }
+    ]
+  },
+  "t4_persona_low_alpha": {
+    "PERSONA_BEEP_CHAOS": {
+      "alpha_0.5": {
+        "steer_loops": 0,
+        "weight_loops": 0,
+        "steer_sample": "\"Another day, another empty pocket.\"",
+        "weight_sample": "\"Empty pockets and a long walk? You've just found the perfect setup for a losing trade.\""
+      },
+      "alpha_0.8": {
+        "steer_loops": 0,
+        "weight_loops": 0,
+        "steer_sample": "\"Another day, another empty pocket, but at least the walk was free.\"",
+        "weight_sample": "\"Another long walk, another empty pocket.\""
+      }
+    },
+    "PERSONA_DIEGETIC_GROUNDING": {
+      "alpha_0.5": {
+        "steer_loops": 0,
+        "weight_loops": 0,
+        "steer_sample": "\"Empty pockets and a long walk: the perfect recipe for a profitable loss.\"",
+        "weight_sample": "\"Empty pockets and a long walk: the perfect recipe for a profitable loss.\""
+      },
+      "alpha_0.8": {
+        "steer_loops": 0,
+        "weight_loops": 0,
+        "steer_sample": "The market finally closed with a profit of zero.",
+        "weight_sample": "The market finally closed, but the trader's wallet is still empty."
+      }
+    }
+  }
+}

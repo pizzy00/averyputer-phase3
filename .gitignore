@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+artifacts/exp17_avp3_parity_ref.bin
+*.tmp
+.DS_Store

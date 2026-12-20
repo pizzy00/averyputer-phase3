@@ -1,0 +1,181 @@
+{
+  "donor_model": "RAON-1 Nano (1536D, 24L MLA)",
+  "recipient_model": "Qwen3.5-4B (2560D, 32L GatedDeltaNet)",
+  "shared_vocab_size": 2000,
+  "n_fit": 1600,
+  "n_test": 400,
+  "plato_dim": 512,
+  "keep_rank": 64,
+  "n_plato_packets": 22,
+  "packet_names": [
+    "CONCEPT_FRANCE",
+    "CONCEPT_GERMANY",
+    "CONCEPT_JAPAN",
+    "CONCEPT_ITALY",
+    "CONCEPT_SPAIN",
+    "CONCEPT_EGYPT",
+    "CONCEPT_GREECE",
+    "CONCEPT_POLAND",
+    "CONCEPT_AUSTRIA",
+    "CONCEPT_PORTUGAL",
+    "CONCEPT_IRELAND",
+    "CONCEPT_THAILAND",
+    "CONCEPT_PERU",
+    "CONCEPT_CANADA",
+    "CONCEPT_CHINA",
+    "CONCEPT_RUSSIA",
+    "PERSONA_NARRATOR_ROAST",
+    "PERSONA_BEEP_CHAOS",
+    "PERSONA_DIEGETIC_GROUNDING",
+    "PERSONA_TACTICAL_CAUTION",
+    "RANDOM_CONTROL_PERSONA",
+    "RANDOM_CONTROL_CONCEPT"
+  ],
+  "hub_l2_to_l6": {
+    "debiased_cka": 0.8121,
+    "plato": {
+      "cos_mean": 0.5681,
+      "top1_pct": 99.25,
+      "top5_pct": 100.0
+    },
+    "random_ctrl": {
+      "cos_mean": -0.0015,
+      "top1_pct": 0.0,
+      "top5_pct": 0.5
+    }
+  },
+  "hub_l15_to_l20": {
+    "debiased_cka": 0.8198,
+    "plato": {
+      "cos_mean": 0.6688,
+      "top1_pct": 98.25,
+      "top5_pct": 99.75
+    },
+    "random_ctrl": {
+      "cos_mean": 0.0119,
+      "top1_pct": 0.25,
+      "top5_pct": 0.75
+    }
+  },
+  "pytorch_concept_swap_l6_subj": [
+    {
+      "mode": "replace",
+      "top1_flip_pct": 50.0,
+      "top1_flips": 5,
+      "n": 10,
+      "mean_logit_shift": 14.142
+    },
+    {
+      "mode": "delta_swap",
+      "top1_flip_pct": 0.0,
+      "top1_flips": 0,
+      "n": 10,
+      "mean_logit_shift": 0.431
+    },
+    {
+      "mode": "random_replace",
+      "top1_flip_pct": 0.0,
+      "top1_flips": 0,
+      "n": 10,
+      "mean_logit_shift": 10.012
+    }
+  ],
+  "woodbury_inverse_max_err": {
+    "6": 1.719165199676187e-05,
+    "20": 1.2302237277161954e-05,
+    "31": 1.8550728839661357e-05
+  },
+  "stock_qwen_baseline": {
+    "lore_8": 0,
+    "trivia_20": 20,
+    "kenshi_ctrl_10": 4,
+    "stock_lore_outputs": [
+      "Squin",
+      "Katana",
+      "Black Scratch",
+      "Mongrel Tower",
+      "The Hub is a fictional location from the",
+      "SWAMP",
+      "Sho-Battai",
+      "Admag"
+    ]
+  },
+  "stack_8facts_sweep": [
+    {
+      "lam_keep": 0.5,
+      "gamma_gram": 0.1,
+      "total_rank": 21,
+      "frob_norm": 5.415,
+      "bare_ok": 8,
+      "para_ok": 7,
+      "trivia_ok": 20,
+      "kenshi_ctrl_ok": 3
+    },
+    {
+      "lam_keep": 0.5,
+      "gamma_gram": 1.0,
+      "total_rank": 21,
+      "frob_norm": 5.413,
+      "bare_ok": 8,
+      "para_ok": 7,
+      "trivia_ok": 20,
+      "kenshi_ctrl_ok": 3
+    },
+    {
+      "lam_keep": 2.0,
+      "gamma_gram": 0.1,
+      "total_rank": 21,
+      "frob_norm": 5.383,
+      "bare_ok": 8,
+      "para_ok": 7,
+      "trivia_ok": 20,
+      "kenshi_ctrl_ok": 3
+    },
+    {
+      "lam_keep": 2.0,
+      "gamma_gram": 1.0,
+      "total_rank": 21,
+      "frob_norm": 5.373,
+      "bare_ok": 8,
+      "para_ok": 7,
+      "trivia_ok": 20,
+      "kenshi_ctrl_ok": 3
+    },
+    {
+      "lam_keep": 10.0,
+      "gamma_gram": 0.1,
+      "total_rank": 21,
+      "frob_norm": 5.301,
+      "bare_ok": 8,
+      "para_ok": 7,
+      "trivia_ok": 20,
+      "kenshi_ctrl_ok": 3
+    },
+    {
+      "lam_keep": 10.0,
+      "gamma_gram": 1.0,
+      "total_rank": 21,
+      "frob_norm": 5.254,
+      "bare_ok": 8,
+      "para_ok": 7,
+      "trivia_ok": 20,
+      "kenshi_ctrl_ok": 3
+    }
+  ],
+  "best_stack_config": {
+    "lam_keep": 0.5,
+    "gamma_gram": 0.1,
+    "total_rank": 21,
+    "frob_norm": 5.415,
+    "bare_ok": 8,
+    "para_ok": 7,
+    "trivia_ok": 20,
+    "kenshi_ctrl_ok": 3
+  },
+  "default_lam_keep": 0.5,
+  "default_gamma_gram": 0.1,
+  "max_patch_frob_norm": 25.0,
+  "avp3_bytes": 10906632,
+  "avp3_mib": 10.401,
+  "elapsed_s": 262.41
+}
