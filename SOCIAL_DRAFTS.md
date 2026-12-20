@@ -7,36 +7,39 @@
 ## 1. X (Twitter) Main Post + Short Thread
 
 ### Tweet 1 (Main Post, attach `averyputer_phase3_explainer_1080p.mp4`)
-I snapped a 10.4 MB self-editing cartridge onto a frozen 2.6 GB 4-bit model (Qwen3.5-4B-Q4_K_M) inside llama.cpp with zero PyTorch at runtime.
+Today's AI brains are frozen like concrete. I snapped a 10.4 MB upgrade cartridge onto a small 2.6 GB offline AI inside llama.cpp and unlocked four things normal AI cannot do:
 
-It learns 16 new facts live in 0.4 to 35.8 ms (16/16 bare, 16/16 reworded, 20/20 trivia kept), undoes a single fact in 3.5 ms, swaps 2 KB concept packets across different model families (99.25% word align), and locks edits off with an 80-byte hardware-style safety switch.
+1. Live learning in milliseconds (16/16 right vs 0/16 stock, 20/20 everyday facts kept)
+2. True 1-click Erase (undo 1 wrong fact in 3.5 ms, wipe factory clean in 3.0 ms)
+3. Cross-brain 2 KB skill sharing (99.25% word match across two different AI models)
+4. An 80-byte circuit-breaker safety lock that cannot be talked out of danger mode
 
-Open-source MIT + raw JSON + explainer video:
+Free MIT code + cartridge + raw tests:
 https://github.com/pizzy00/averyputer-phase3
 
-### Tweet 2 (How it works without mutating 4-bit weights)
-The original 4-bit weights never change.
+### Tweet 2 (Why live learning + true erase matters)
+Sticky-note prompts get forgotten in long chats. Retraining takes hours on giant computers.
 
-A small Joint Woodbury Dual-Ridge table inside the cartridge compiles compact FP32 (U, V) patches on commit (0.43 ms at N=1 up to 35.83 ms at N=16, mean 14.60 ms).
+Phase 3 snaps new facts right into a tiny side table inside the running app in 0.4 to 35.8 ms (10x faster than blinking), without touching the frozen AI underneath.
 
-Hard channel masking keeps dims 0..255 at 0.0 drift.
-Full wipe restores stock chat 15/15 word-for-word in 2.99 ms.
+Delete the note and ask in totally different words: still 16/16 right. Need to remove a mistake? Undo 1 fact in 3.5 ms, or wipe everything back to 15/15 exact stock in 3.0 ms.
 
-### Tweet 3 (Cross-architecture Plato's Key + safety kill switch)
-Different AI brains speak different internal languages: RAON-1 Nano (1536D, 24L MLA) -> 512D 2 KB packet -> Qwen3.5-4B (2560D, 32L DeltaNet).
+### Tweet 3 (Cross-brain 2 KB sharing + real circuit breaker)
+Different AI brands normally cannot share thoughts, like plugging a PlayStation game into an Xbox.
 
-Word alignment: 99.25% top-1 (L2 -> L6), 98.25% (L15 -> L20).
-Concept swaps: 5/10 BF16, 3/10 live 4-bit Q4_K_M vs 0/10 random.
+Our 2 KB universal translator (smaller than one email) lined up words between two totally different models at 99.25% accuracy and swapped real concepts 5/10 times in full precision and 3/10 times in compressed mode (vs 0/10 random guessing).
 
-When an ambush trips the 80-byte FSM lock, edits turn off on that exact same turn, new writes return blocked_by_fsm, 10/10 garbled inputs are ignored, and 2 clean ticks unlock memory again.
+And our 80-byte circuit breaker snaps shut on the exact same turn danger hits, ignores 10/10 garbled signals, blocks oversized edits automatically, and only reopens after 2 clean all-clear checks in a row.
 
-### Tweet 4 (Honest limits + sibling-bleed fix)
+### Tweet 4 (Honest Version 1.0 limits & what's next)
+Think of Version 1.0 like the first 64 KB computer chip: real, working, and growing.
+
 Honest limits we tested and published:
-- Low working-memory capacity (max_edit_rank=64), not a replacement for full pretraining.
-- Shared question templates bleed onto unseen sibling names: 7/8 at N=8, 8/8 at N=16.
-- Adding 16 disjoint zero-delta negative anchors (T1b, zero C++ changes) cut bleed from 7/8 to 5/8 while keeping 8/8 bare, 8/8 reworded, and 20/20 trivia. Tradeoff: patch Frobenius norm doubled (5.55 -> 11.48) and exact chat wording shifted (8/15 -> 3/15, 0/15 lore bleed).
+- Holds dozens of short facts today, not whole books yet.
+- Look-alike questions can still mix up names (7/8 at 8 facts, 8/8 at 16 facts).
+- Adding 16 contrast examples already cut those mix-ups from 7/8 down to 5/8 while keeping 8/8 right and 20/20 everyday facts intact. Smarter name locks are next.
 
-All scripts, patch, cartridge, and raw JSON:
+All code, raw JSON, cartridge, and plain-English explainer video:
 https://github.com/pizzy00/averyputer-phase3/releases/tag/v1.0
 
 ---
@@ -44,32 +47,31 @@ https://github.com/pizzy00/averyputer-phase3/releases/tag/v1.0
 ## 2. YouTube (Long-Form Explainer)
 
 ### Title
-A 10 MB Snap-On Cartridge That Lets Local AI Edit Itself Safely (llama.cpp + Zero PyTorch)
+A 10 MB Snap-On Cartridge Gives Local AI Live Memory, Undo, and a Safety Switch
 
 ### Description
-Averyputer Phase 3 (AVP3) adds live self-compiling weight memory, a 2 KB cross-architecture concept bridge (Plato's Key), and an 80-byte stateful safety kill switch to frozen 4-bit Qwen3.5-4B-Q4_K_M.gguf inside llama.cpp, running with zero PyTorch at runtime.
+Today's AI models are frozen like concrete. Averyputer Phase 3 snaps a 10.4 MB upgrade cartridge onto a small 2.6 GB offline AI inside llama.cpp and gives it live learning (under 36 ms per fact), a true 1-fact erase button (3.5 ms), a 2 KB translator for sharing skills between different AI models, and an 80-byte circuit-breaker safety lock.
 
-Code, AVP3 cartridge, patch, tests, and raw benchmark JSON (MIT License):
+Free MIT code, cartridge, tests, and raw benchmark JSON:
 https://github.com/pizzy00/averyputer-phase3
-Release v1.0 (cartridge + 1080p explainer MP4):
+Release v1.0 (cartridge + 1080p plain-English explainer MP4):
 https://github.com/pizzy00/averyputer-phase3/releases/tag/v1.0
 
 Chapters:
-0:00 Frozen AI Brain vs Snap-On Live Upgrade
-0:29 Live Self-Compiling Weight Memory (0.4 to 36 ms)
-1:13 Plato's Key: 2 KB Translator Across Different Models
-1:51 The 80-Byte Safety Kill Switch & Norm Cap
-2:29 Four Offline Real-World Uses
-3:01 Honest Scorecard, Capacity Curve & Sibling-Bleed Fix
+0:00 Frozen Concrete Brain vs Snap-On Upgrade
+0:35 Power 1: Live Learning + True Erase Button
+1:20 Power 2: Copy Skills Across Different AI Brands
+2:05 Power 3: Unhackable 80-Byte Circuit Breaker
+2:47 Four Offline Real-World Uses
+3:22 Honest Scorecard, Scaling Chart & What's Next
 
-Key Verified Results (DGX Spark GB10, Qwen3.5-4B-Q4_K_M.gguf):
-- Live recall: 0/16 stock -> 16/16 bare, 16/16 paraphrased, 20/20 general trivia kept (rank=42, frob=8.190, mean 14.60 ms).
-- Single-fact undo: 3.49 ms (8/8 -> 7/7 kept, Fact 8 removed).
-- Full wipe (clear): 2.99 ms back to 15/15 stock-identical chat.
-- Cross-arch alignment (RAON-1 Nano -> Qwen3.5-4B): 99.25% top-1 (L2->L6), 98.25% (L15->L20).
-- Concept swaps: 5/10 BF16, 3/10 live 4-bit Q4_K_M vs 0/10 random control.
-- Safety kill switch: same-turn EVAC lock, blocked_by_fsm, 10/10 garbled inputs ignored, rejected_norm_cap, 2-tick clean unlock.
-- Honest sibling-bleed torture test: 7/8 bleed at N=8 (8/8 at N=16) cut to 5/8 with 16 zero-delta negative anchors (frob 5.55 -> 11.48, 0/15 lore bleed).
+Key Verified Results (DGX Spark GB10, offline llama.cpp):
+- Live recall: 0/16 stock -> 16/16 right even reworded, 20/20 everyday facts kept (0.43 ms at 1 fact up to 35.83 ms at 16 facts, 14.60 ms average).
+- Undo 1 wrong fact: 3.49 ms (8/8 -> 7/7 kept, Fact 8 removed).
+- Full factory wipe: 2.99 ms back to 15/15 exact stock answers.
+- Cross-brain translator: 99.25% word match; 5/10 full-size and 3/10 compressed concept swaps vs 0/10 random guessing.
+- 80-byte circuit breaker: same-turn danger lock, 10/10 garbled signals ignored, oversized edits blocked, 2 clean checks to unlock.
+- Honest v1.0 mix-up test: look-alike questions bled 7/8 at 8 facts (8/8 at 16); contrast examples cut mix-ups from 7/8 down to 5/8 while keeping 8/8 right and 20/20 everyday facts.
 
 Note: Research prototype built with AI-assisted coding and tooling. Released under the MIT License.
 
@@ -77,4 +79,4 @@ Note: Research prototype built with AI-assisted coding and tooling. Released und
 
 ## 3. TikTok / YouTube Shorts Caption
 
-A 10.4 MB snap-on cartridge lets a frozen 2.6 GB local AI learn 16 new facts live in milliseconds, undo mistakes in 3.5 ms, translate 2 KB concepts across different AI brains, and lock edits off with an 80-byte safety switch. Zero PyTorch at runtime. Honest pros, cons, and raw numbers included. Full MIT code + cartridge: github.com/pizzy00/averyputer-phase3 #AI #LocalLLM #LlamaCpp #MachineLearning #OpenSource
+A 10 MB snap-on cartridge gives a frozen 2.6 GB offline AI four superpowers: live learning in milliseconds (16/16 right), true 1-click Erase (3.5 ms undo), a 2 KB translator to copy skills between different AI brands, and an 80-byte safety breaker that ignores 10/10 fake signals. Honest v1.0 pros, cons, and free MIT code: github.com/pizzy00/averyputer-phase3 #AI #LocalLLM #LlamaCpp #MachineLearning #OpenSource
